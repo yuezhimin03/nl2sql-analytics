@@ -1,0 +1,3 @@
+# 主路径零依赖（Python 标准库）。以下仅为可选 FastAPI 版本所需：
+# fastapi
+# uvicorn
